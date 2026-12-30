@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" role="img" aria-labelledby="title desc">
+<title id="title">Garden bruschetta</title><desc id="desc">Illustration of toasted bread with tomato and basil.</desc>
+<rect width="420" height="300" rx="24" fill="#f3ead9"/><ellipse cx="210" cy="230" rx="150" ry="24" fill="#d5c4a6"/>
+<g transform="rotate(-8 210 150)"><rect x="65" y="85" width="290" height="125" rx="35" fill="#b8753e"/><rect x="78" y="96" width="264" height="103" rx="29" fill="#e7b86e"/>
+<g fill="#c94f3e"><circle cx="135" cy="137" r="26"/><circle cx="207" cy="122" r="25"/><circle cx="277" cy="145" r="26"/><circle cx="183" cy="174" r="22"/><circle cx="250" cy="180" r="19"/></g>
+<g fill="#47734b"><ellipse cx="158" cy="116" rx="10" ry="20" transform="rotate(35 158 116)"/><ellipse cx="235" cy="148" rx="10" ry="21" transform="rotate(-30 235 148)"/><ellipse cx="305" cy="120" rx="9" ry="18" transform="rotate(40 305 120)"/></g></g>
+<g fill="#f8d98e"><circle cx="110" cy="105" r="4"/><circle cx="294" cy="174" r="4"/><circle cx="218" cy="190" r="4"/></g></svg>
