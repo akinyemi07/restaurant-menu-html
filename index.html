@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore the fictional Savour & Sage restaurant menu, from small plates to desserts.">
+  <title>Savour &amp; Sage | Restaurant Menu</title>
+  <style>
+    :root { color-scheme: light; --ink: #26332d; --muted: #68756e; --green: #315b46; --cream: #fbf8f1; --line: #e7e2d7; --gold: #bd8b45; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--cream); color: var(--ink); font-family: Georgia, "Times New Roman", serif; line-height: 1.6; }
+    header { padding: 3.5rem 1.25rem 2.5rem; text-align: center; color: #fff; background: linear-gradient(135deg, #203d30, #52745a); }
+    header p { margin: .4rem 0 0; color: #e4eadf; font: 0.95rem/1.6 Arial, sans-serif; letter-spacing: .08em; text-transform: uppercase; }
+    h1 { margin: 0; font-size: clamp(2.5rem, 7vw, 4.5rem); letter-spacing: .02em; }
+    main { width: min(100% - 2rem, 1050px); margin: 2.5rem auto; }
+    .intro { max-width: 680px; margin: 0 auto 2rem; text-align: center; }
+    .intro h2 { margin-bottom: .3rem; color: var(--green); font-size: 2rem; }
+    .intro p { margin-top: 0; color: var(--muted); }
+    .menu-card { overflow: hidden; border: 1px solid var(--line); border-radius: 18px; background: #fff; box-shadow: 0 14px 35px #26332d0c; }
+    table { width: 100%; border-collapse: collapse; }
+    caption { padding: 1rem; color: var(--muted); font: .85rem Arial, sans-serif; text-align: left; }
+    thead { color: #fff; background: var(--green); font: 600 .9rem Arial, sans-serif; text-align: left; }
+    th, td { padding: .9rem 1rem; vertical-align: middle; }
+    th { white-space: nowrap; }
+    tbody tr:not(.category-row) { border-bottom: 1px solid var(--line); }
+    tbody tr:last-child { border-bottom: 0; }
+    .category-row th { padding: .8rem 1rem; color: var(--green); background: #f3f5ef; font: 700 1rem Arial, sans-serif; letter-spacing: .08em; text-transform: uppercase; }
+    .dish-image { display: block; width: 104px; height: 78px; object-fit: cover; border-radius: 10px; background: #eee; }
+    .dish-name { font-weight: 700; }
+    .description { color: var(--muted); font: .93rem/1.5 Arial, sans-serif; }
+    .price { color: var(--green); font-weight: 700; white-space: nowrap; }
+    .text-only { color: #a0a79f; font: .85rem Arial, sans-serif; }
+    .note { margin: 1.25rem 0 0; color: var(--muted); font: .85rem Arial, sans-serif; text-align: center; }
+    footer { padding: 1.7rem 1rem; color: #e4eadf; background: #203d30; text-align: center; font: .9rem Arial, sans-serif; }
+    footer p { margin: .25rem; }
+    @media (max-width: 650px) {
+      main { width: min(100% - 1rem, 1050px); margin: 1.25rem auto; }
+      .menu-card { overflow-x: auto; }
+      table { min-width: 620px; }
+      th, td { padding: .75rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Savour &amp; Sage</h1>
+    <p>Seasonal kitchen · Thoughtfully prepared</p>
+  </header>
+
+  <main>
+    <section class="intro" aria-labelledby="menu-heading">
+      <h2 id="menu-heading">Our Menu</h2>
+      <p>Fresh ingredients, familiar comforts, and a little something unexpected. Every dish is made with care.</p>
+    </section>
+
+    <section class="menu-card" aria-label="Food and drink menu">
+      <table>
+        <caption>Menu and prices in US dollars. Please tell our team about any allergies.</caption>
+        <thead>
+          <tr>
+            <th scope="col">Image</th>
+            <th scope="col">Dish Name</th>
+            <th scope="col">Description</th>
+            <th scope="col">Price</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="category-row"><th colspan="4" scope="colgroup">Appetizers</th></tr>
+          <tr>
+            <td><img class="dish-image" src="assets/tomato-bruschetta.svg" alt="Toasted bread topped with tomatoes, basil, and olive oil"></td>
+            <td class="dish-name">Garden Bruschetta</td>
+            <td class="description">Grilled sourdough with ripe tomatoes, basil, and a drizzle of olive oil.</td>
+            <td class="price">$8.50</td>
+          </tr>
+          <tr>
+            <td><img class="dish-image" src="assets/roasted-carrot-soup.svg" alt="A bowl of creamy roasted carrot soup garnished with herbs"></td>
+            <td class="dish-name">Roasted Carrot Soup</td>
+            <td class="description">Slow-roasted carrots blended with ginger, coconut cream, and fresh herbs.</td>
+            <td class="price">$7.00</td>
+          </tr>
+          <tr>
+            <td class="text-only">—</td>
+            <td class="dish-name">Crispy Herb Potatoes</td>
+            <td class="description">Golden baby potatoes tossed with rosemary, garlic, and sea salt.</td>
+            <td class="price">$6.50</td>
+          </tr>
+        </tbody>
+        <tbody>
+          <tr class="category-row"><th colspan="4" scope="colgroup">Main Courses</th></tr>
+          <tr>
+            <td><img class="dish-image" src="assets/lemon-herb-salmon.svg" alt="Grilled salmon served with lemon and green vegetables"></td>
+            <td class="dish-name">Lemon Herb Salmon</td>
+            <td class="description">Pan-seared salmon with lemon, garden greens, and a light dill sauce.</td>
+            <td class="price">$19.00</td>
+          </tr>
+          <tr>
+            <td class="text-only">—</td>
+            <td class="dish-name">Wild Mushroom Risotto</td>
+            <td class="description">Creamy arborio rice with seasonal mushrooms, parmesan, and thyme.</td>
+            <td class="price">$16.50</td>
+          </tr>
+          <tr>
+            <td class="text-only">—</td>
+            <td class="dish-name">Grilled Chicken Bowl</td>
+            <td class="description">Herb-marinated chicken with brown rice, roasted vegetables, and yogurt dressing.</td>
+            <td class="price">$17.00</td>
+          </tr>
+        </tbody>
+        <tbody>
+          <tr class="category-row"><th colspan="4" scope="colgroup">Desserts</th></tr>
+          <tr>
+            <td class="text-only">—</td>
+            <td class="dish-name">Vanilla Bean Panna Cotta</td>
+            <td class="description">Silky vanilla cream with a bright seasonal berry compote.</td>
+            <td class="price">$7.50</td>
+          </tr>
+          <tr>
+            <td class="text-only">—</td>
+            <td class="dish-name">Dark Chocolate Tart</td>
+            <td class="description">Rich dark chocolate ganache in a crisp cocoa pastry shell.</td>
+            <td class="price">$8.00</td>
+          </tr>
+          <tr>
+            <td class="text-only">—</td>
+            <td class="dish-name">Citrus Olive Oil Cake</td>
+            <td class="description">Moist orange and lemon cake served with lightly whipped cream.</td>
+            <td class="price">$7.00</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+    <p class="note">Fictional restaurant created for the HTML Fundamentals Project HTML 2 checkpoint.</p>
+  </main>
+
+  <footer>
+    <p><strong>Savour &amp; Sage</strong> · 24 Garden Lane, Your City</p>
+    <p>Open Tuesday–Sunday · 12:00 PM–10:00 PM</p>
+    <p>&copy; 2026 Savour &amp; Sage. All menu items and details are fictional.</p>
+  </footer>
+</body>
+</html>
